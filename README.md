@@ -136,6 +136,7 @@ SnipX/
 │   └── release.yml                # GitHub Actions 自动测试、打包 DMG 并发布至 Release
 ├── Package.swift                  # SwiftPM 配置（SnipCore 库 + SnipX 可执行程序 + 测试目标）
 ├── Resources/
+│   ├── AppIcon.icns               # 多分辨率 macOS 应用图标（16px–1024px @1x/@2x）
 │   └── Info.plist                 # 应用 Bundle 元信息、LSUIElement 与屏幕录制权限描述
 ├── scripts/
 │   ├── build.sh                   # Release 编译、.app 目录组装与 codesign 签名脚本
